@@ -3,6 +3,7 @@
 import { getUsers } from "@/src/services/users/get";
 import { Trash2, Edit, UserPlus, X, Mail, User } from "lucide-react";
 import { useEffect, useState } from "react";
+import SignInView from "@/src/features/signin/SigninView";
 import Sidebar from "../../../components/organisms/Sidebar";
 import DashboardLayout from "../../../components/templates/DashboardLayout";
 
@@ -47,7 +48,7 @@ export default function UsuariosPage() {
     }
     loadUsers();
   }, []);
-
+  
   const handleOpenModal = (user: User | null = null) => {
     if (user) {
       setCurrentUser(user);
