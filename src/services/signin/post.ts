@@ -1,5 +1,5 @@
 export async function signIn(data: { email: string; password: string }) {
-  const response = await fetch('http://localhost:3001/users/signin', {
+  const response = await fetch("http://localhost:3001/users/signin", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(data),
